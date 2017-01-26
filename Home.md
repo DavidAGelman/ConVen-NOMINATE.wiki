@@ -1,7 +1,5 @@
 Welcome to the ConVen-NOMINATE wiki!
 
-Welcome to the ConVen-NOMINATE wiki!
-
 Here are some relevant links to the Convention w-NOMINATE.
 
 [A Spatial Analysis of Delegate Voting at the Constitutional Convention (2013)](https://www.cambridge.org/core/journals/journal-of-economic-history/article/a-spatial-analysis-of-delegate-voting-at-the-constitutional-convention/7C03B30B14163E597F0BD83EBB86AB9F#)
